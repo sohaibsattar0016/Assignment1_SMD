@@ -1,0 +1,9 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_text">#FF888888</color>
+    <color name="brown_text">#FF8B4513</color>
+    <color name="brown_accent">#FF8B4513</color>
+    <color name="red_background">#FFB85450</color>
+    <color name="white_transparent">#88FFFFFF</color>
+</resources>

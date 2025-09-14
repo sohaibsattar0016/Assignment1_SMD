@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#000000"
+    tools:context=".MainActivity18">
+
+    <!-- Status Bar -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/statusbarblack"
+        android:scaleType="fitXY" />
+
+    <!-- Camera Section - 75% of screen -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.75">
+
+        <!-- Camera Background/Viewfinder -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/postimage9"
+            android:scaleType="centerCrop" />
+
+        <!-- Top Left Controls -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="20dp">
+
+            <!-- Gallery Icon -->
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/dp5"
+                android:scaleType="centerCrop"
+                android:layout_marginEnd="16dp" />
+
+
+
+        </LinearLayout>
+
+        <!-- Top Right Close Button -->
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/chevronright"
+            app:tint="#FFFFFF"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="20dp"
+            android:padding="6dp" />
+
+        <!-- Bottom Camera Controls - Single Horizontal LinearLayout -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:orientation="horizontal"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="20dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:gravity="center_vertical">
+
+            <!-- Gallery Thumbnail -->
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:src="@drawable/dp5"
+                android:scaleType="centerCrop" />
+
+            <!-- Flash Control -->
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:src="@drawable/like"
+                app:tint="#FFFFFF"
+                android:padding="15dp" />
+
+            <!-- Capture Button (Larger) -->
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/cameraclick">
+
+            </de.hdodenhof.circleimageview.CircleImageView>
+
+            <!-- Timer -->
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:src="@drawable/grid"
+                app:tint="#FFFFFF"
+                android:padding="15dp" />
+
+            <!-- Switch Camera -->
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:src="@drawable/menu"
+                app:tint="#FFFFFF"
+                android:padding="15dp" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <!-- Bottom Section - 25% of screen -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.1"
+        android:orientation="vertical"
+        android:background="#000000">
+
+        <!-- Camera Mode Selector with Horizontal Scroll -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginTop="20dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp">
+
+                <!-- Type -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="TYPE"
+                    android:textSize="12sp"
+                    android:textColor="#FF6B6B"
+                    android:layout_marginEnd="30dp" />
+
+                <!-- Live -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="30dp"
+                    android:text="LIVE"
+                    android:textColor="#FF6B6B"
+                    android:textSize="12sp" />
+
+                <!-- Normal (Active) -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="NORMAL"
+                    android:textSize="12sp"
+                    android:textColor="#FF6B6B"
+                    android:textStyle="bold"
+                    android:layout_marginEnd="30dp" />
+
+                <!-- Boomerang -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="BOOMERANG"
+                    android:textSize="12sp"
+                    android:textColor="#FF6B6B"
+                    android:layout_marginEnd="30dp" />
+
+                <!-- Super -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SUPER"
+                    android:textSize="12sp"
+                    android:textColor="#FF6B6B"
+                    android:layout_marginEnd="30dp" />
+
+                <!-- Portrait -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="PORTRAIT"
+                    android:textSize="12sp"
+                    android:textColor="#FF6B6B"
+                    android:layout_marginEnd="30dp" />
+
+                <!-- Night -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="NIGHT"
+                    android:textSize="12sp"
+                    android:textColor="#FF6B6B" />
+
+            </LinearLayout>
+
+        </HorizontalScrollView>
+
+        <!-- Mode Indicator Line -->
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/homebar_brown"
+            android:layout_marginLeft="106dp">
+
+        </ImageView>
+
+    </LinearLayout>
+
+</LinearLayout>
